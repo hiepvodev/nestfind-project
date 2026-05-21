@@ -16,7 +16,8 @@ export default function Nav() {
   const handleLogout = () => {
     localStorage.removeItem(STORAGE_KEYS.TOKEN);
     localStorage.removeItem(STORAGE_KEYS.USER);
-    router.push('/');
+    setUser(null);
+    router.push('/login');
   };
 
   return (
